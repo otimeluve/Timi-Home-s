@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Anime Login Form</title>
+    <style>
+        /* Mengatur background utama dengan gambar lokal */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+            /* Nama file foto yang harus ada di folder yang sama */
+            background: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)), 
+                        url('download (3).jpg'); 
+            
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* Bingkai utama form */
+        .login-box {
+            background: rgba(255, 235, 245, 0.9); /* Warna pink pastel transparan */
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+            border: 4px solid #ffc1d6;
+            text-align: center;
+            width: 320px;
+        }
+
+        .login-box h2 {
+            color: #ff85a2;
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-shadow: 1px 1px 2px #fff;
+        }
+
+        /* Styling Input */
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border-radius: 20px;
+            border: 2px solid #ffc1d6;
+            outline: none;
+            box-sizing: border-box;
+            background: #fff;
+            color: #ff85a2;
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            border-color: #ff85a2;
+            box-shadow: 0 0 8px rgba(255, 133, 162, 0.3);
+        }
+
+        .input-group input::placeholder {
+            color: #ffb6c1;
+        }
+
+        /* Tombol Login */
+        .btn-login {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(to right, #ff9a9e, #fecfef);
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        .btn-login:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 154, 158, 0.4);
+        }
+
+        /* Dekorasi tambahan */
+        .footer-text {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #ff85a2;
+        }
+
+        .footer-text a {
+            color: #ff4d79;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>✨ Welcome Back! ✨</h2>
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn-login">Login Kawaii~</button>
+        </form>
+        <div class="footer-text">
+            Belum punya akun? <a href="#">Sign Up Here</a>
+        </div>
+    </div>
+
+</body>
+</html>
